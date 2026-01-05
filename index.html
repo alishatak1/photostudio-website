@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhotoStudio - Professional Photography</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1><img src="https://img.freepik.com/premium-vector/camera-logo-vector_535345-915.jpg?w=2000"
+                    alt="logo">PhotoStudio</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#booking">Book Now</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h2>Welcome to PhotoStudio</h2>
+            <p>Capturing life's beautiful moments with professional photography services.</p>
+            <a href="#portfolio" class="btn">View Portfolio</a>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2>Our Portfolio</h2>
+            <div class="gallery">
+                <figure><img src="https://i.pinimg.com/originals/e3/c0/b5/e3c0b57e39b9038b5a33a28d7953f24d.jpg"
+                        alt="Portrait 1">
+                    <figcaption>Portrait</figcaption>
+                </figure>
+                <figure><img
+                        src="https://shanewebber.com/wp-content/uploads/2017/10/wedding-styles-explained-wedding-photography-100016-scaled.jpg"
+                        alt="Wedding 1">
+                    <figcaption>Wedding</figcaption>
+                </figure>
+                <figure><img
+                        src="https://static.vecteezy.com/system/resources/previews/028/113/553/non_2x/aerial-view-of-rain-forest-at-the-daylight-ai-generative-free-photo.jpg"
+                        alt="Nature 1">
+                    <figcaption>Nature</figcaption>
+                </figure>
+                <figure><img src="https://cdn.pixabay.com/photo/2023/06/13/16/25/baby-8061294_1280.jpg"
+                        alt="Baby shoot">
+                    <figcaption>Baby Shoot</figcaption>
+                </figure>
+                <figure><img src="https://i.pinimg.com/originals/38/2f/3a/382f3aea9393b4ec9b7eaa0dd09417ee.jpg"
+                        alt="baby shoot">
+                    <figcaption>Model</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="booking">
+        <div class="container">
+            <h2>Book Your Session</h2>
+            <form id="bookingForm">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <input type="date" id="date" required>
+                <select id="service" required>
+                    <option value="">Select Service</option>
+                    <option value="portrait">Portrait</option>
+                    <option value="wedding">Wedding</option>
+                    <option value="nature">Nature</option>
+                    <option value="baby shoot">Baby Shoot</option>
+                    <option value="model">Model</option>
+                </select>
+                <textarea id="message" placeholder="Additional Message"></textarea>
+                <button type="submit" class="btn">Submit Booking</button>
+            </form>
+            <p id="successMessage" style="display: none; color: greenyellow; margin-top: 10px;">Slot Booked
+                Successfully</p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p>Email: info@photostudio.com</p>
+            <p>Phone: (123) 456-7890</p>
+            <p>Address: 123 Photo Lane, City, State 12345</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 PhotoStudio. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
